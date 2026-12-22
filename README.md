@@ -4,8 +4,8 @@ A small full-stack app for an animal shelter: a Supabase table, a Node/Express A
 
 ## Live links
 
-- Website: _added after deployment_
-- API: _added after deployment_
+- Website: https://pet-shelter-web-navy.vercel.app
+- API: https://pet-shelter-api.vercel.app/api/pets
 
 ## API
 
